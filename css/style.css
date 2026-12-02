@@ -131,9 +131,41 @@ html.a11y-vision-tritanopia #a11y-target {
     height: 4rem;
 }
 
+.calendar-table {
+    table-layout: fixed;
+}
+
+.calendar-table td {
+    height: 5.25rem;
+}
+
+.calendar-day-button {
+    min-height: 4.5rem;
+}
+
+.calendar-event {
+    font-size: 0.7rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
     }
 
+}
+
+@media (max-width: 575.98px) {
+    .calendar-table td {
+        height: 4.25rem;
+        padding: 0.25rem;
+    }
+
+    .calendar-day-button {
+        min-height: 3.5rem;
+    }
+
+    .calendar-event {
+        font-size: 0.6rem;
+        line-height: 1.1;
+    }
 }
