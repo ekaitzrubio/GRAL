@@ -36,150 +36,128 @@
         </defs>
     </svg>
 
-    <a class="visually-hidden-focusable position-fixed top-0 start-0 m-3 p-3 z-3 text-white bg-primary rounded-3" href="#a11y-target">Joan edukira</a>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm sticky-top py-2">
-        <div class="container-fluid px-4">
+    <a class="visually-hidden-focusable position-fixed top-0 start-0 m-3 p-3 z-3 text-dark bg-white border border-2 border-primary rounded-3 focus-ring" href="#a11y-target">Joan edukira</a>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm sticky-top py-2" aria-label="Nabigazio nagusia">
+        <div class="container">
             <a class="navbar-brand fw-bold fs-4 text-primary" href="./index.html">GrALgunea</a>
-            <ul class="navbar-nav flex-row flex-wrap gap-1 ms-lg-auto me-lg-3 d-none d-lg-flex">
-                <li class="nav-item"><a class="nav-link active fw-semibold" aria-current="page" href="./index.html">Hasiera</a></li>
-                <li class="nav-item"><a class="nav-link" href="./egutegia.html">Egutegia</a></li>
-                <li class="nav-item"><a class="nav-link" href="./memoriak.html">Memoriak</a></li>
-                <li class="nav-item"><a class="nav-link" href="./galdetegia.html">Galdetegia</a></li>
-                <li class="nav-item"><a class="nav-link" href="./araudiorokorra.html">Araudia</a></li>
-                <li class="nav-item"><a class="nav-link" href="./about.html">About Us</a></li>
-            </ul>
-            <div class="d-flex align-items-center gap-2">
-                <button class="btn btn-outline-primary d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#rightDrawer" aria-controls="rightDrawer">
-                    <span aria-hidden="true">☰</span> Menua
-                </button>
+            <button class="navbar-toggler focus-ring" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Nabigazioa ireki edo itxi">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active fw-semibold" aria-current="page" href="./index.html">Hasiera</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./egutegia.html">Egutegia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./memoriak.html">Memoriak</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./galdetegia.html">Galdetegia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./araudiorokorra.html">Araudia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./about.html">About Us</a></li>
+                </ul>
             </div>
         </div>
     </nav>
 
-    <div class="small bg-body-secondary border-bottom py-2 px-4" role="region" aria-label="Irisgarritasun aukerak">
-        <div class="container-fluid d-flex flex-wrap align-items-center justify-content-between gap-2">
-            <span class="fw-semibold text-body">♿ Irisgarritasuna:</span>
-            <div class="d-flex flex-wrap align-items-center gap-2">
-                <div class="btn-group btn-group-sm" role="group" aria-label="Letra tamaina">
-                    <button type="button" class="btn btn-outline-secondary" id="btn-font-dec" title="Letra txikiagotu">A-</button>
-                    <button type="button" class="btn btn-outline-secondary" id="btn-font-reset" title="Letra tamaina lehenetsia">A</button>
-                    <button type="button" class="btn btn-outline-secondary" id="btn-font-inc" title="Letra handitu">A+</button>
-                </div>
-                <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-theme-toggle" aria-label="Aldatu modu argia edo iluna">
-                    <span id="theme-icon">🌙</span> <span id="theme-label">Modu iluna</span>
-                </button>
-                <button type="button" class="btn btn-sm btn-outline-secondary" id="btn-contrast-toggle" aria-pressed="false">
-                    ◐ Kontraste handia
-                </button>
-                <div class="d-flex align-items-center gap-1">
-                    <label for="select-colorblind" class="visually-hidden">Daltonismo mota</label>
-                    <select id="select-colorblind" class="form-select form-select-sm w-auto" aria-label="Daltonismo mota aukeratu">
-                        <option value="none">Kolore normala</option>
-                        <option value="protanopia">Protanopia (Gorria)</option>
-                        <option value="deuteranopia">Deuteranopia (Berdea)</option>
-                        <option value="tritanopia">Tritanopia (Urdina)</option>
-                    </select>
-                </div>
-                <button type="button" class="btn btn-sm btn-outline-danger" id="btn-a11y-reset" title="Aukera guztiak berrezarri">
-                    ↺ Berrezarri
+    <section class="bg-body-secondary border-bottom py-2" aria-labelledby="accessibility-heading">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between gap-2">
+                <span class="small fw-semibold text-body" id="accessibility-heading">♿ Irisgarritasuna</span>
+                <button class="btn btn-sm btn-outline-secondary focus-ring" type="button" data-bs-toggle="collapse" data-bs-target="#accessibilityOptions" aria-expanded="false" aria-controls="accessibilityOptions">
+                    Aukerak <span aria-hidden="true">⌄</span>
                 </button>
             </div>
+            <div class="collapse" id="accessibilityOptions">
+                <div class="d-flex flex-wrap align-items-center gap-2 pt-3">
+                    <div class="btn-group btn-group-sm" role="group" aria-label="Letra tamaina">
+                        <button type="button" class="btn btn-outline-secondary focus-ring" id="btn-font-dec" title="Letra txikiagotu">A-</button>
+                        <button type="button" class="btn btn-outline-secondary focus-ring" id="btn-font-reset" title="Letra tamaina lehenetsia">A</button>
+                        <button type="button" class="btn btn-outline-secondary focus-ring" id="btn-font-inc" title="Letra handitu">A+</button>
+                    </div>
+                    <button type="button" class="btn btn-sm btn-outline-secondary focus-ring" id="btn-theme-toggle" aria-label="Aldatu modu argia edo iluna">
+                        <span id="theme-icon">🌙</span> <span id="theme-label">Modu iluna</span>
+                    </button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary focus-ring" id="btn-contrast-toggle" aria-pressed="false">
+                        ◐ Kontraste handia
+                    </button>
+                    <div class="d-flex align-items-center gap-1">
+                        <label for="select-colorblind" class="visually-hidden">Daltonismo mota</label>
+                        <select id="select-colorblind" class="form-select form-select-sm w-auto focus-ring" aria-label="Daltonismo mota aukeratu">
+                            <option value="none">Kolore normala</option>
+                            <option value="protanopia">Protanopia (Gorria)</option>
+                            <option value="deuteranopia">Deuteranopia (Berdea)</option>
+                            <option value="tritanopia">Tritanopia (Urdina)</option>
+                        </select>
+                    </div>
+                    <button type="button" class="btn btn-sm btn-outline-danger focus-ring" id="btn-a11y-reset" title="Aukera guztiak berrezarri">
+                        ↺ Berrezarri
+                    </button>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
 
-    <div class="offcanvas offcanvas-end" tabindex="-1" id="rightDrawer" aria-labelledby="rightDrawerLabel">
-        <div class="offcanvas-header border-bottom">
-            <h5 class="offcanvas-title fw-bold text-primary" id="rightDrawerLabel">Menu Nagusia</h5>
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Itxi"></button>
-        </div>
-        <div class="offcanvas-body">
-            <ul class="navbar-nav fs-5">
-                <li class="nav-item mb-2">
-                    <a class="nav-link" href="./index.html">🏠 Hasiera</a>
-                </li>
-                <li class="nav-item mb-2">
-                    <a class="nav-link" href="./egutegia.html">📅 Egutegia</a>
-                </li>
-                <li class="nav-item mb-2">
-                    <a class="nav-link" href="./memoriak.html">📄 Memoriak</a>
-                </li>
-                <li class="nav-item mb-2">
-                    <a class="nav-link" href="./galdetegia.html">❓ Galdetegia</a>
-                </li>
-                <li class="nav-item mb-2">
-                    <a class="nav-link" href="./araudiorokorra.html">⚖️ Araudia</a>
-                </li>
-                <li class="nav-item mb-2">
-                    <a class="nav-link" href="./about.html">👥 About Us</a>
-                </li>
-            </ul>
-        </div>
-    </div>
-
-    <div id="a11y-target">
-        <div class="container my-5">
-            <div class="p-4 p-md-5 mb-4 bg-primary text-white rounded-4 shadow-sm">
+    <main id="a11y-target" tabindex="-1">
+        <div class="container py-4 py-lg-5">
+            <section class="gral-hero p-4 p-md-5 mb-4 bg-primary text-white rounded-4 shadow-sm" aria-labelledby="page-title">
                 <div class="container-fluid py-3">
-                    <span class="badge text-bg-light text-primary mb-3">Informatika Fakultatea · UPV/EHU</span>
-                    <h1 class="display-5 fw-bold">Gradu Amaierako Lana (GrAL)</h1>
+                    <span class="badge text-bg-light text-dark mb-3">Informatika Fakultatea · UPV/EHU</span>
+                    <h1 class="display-5 fw-bold" id="page-title">Gradu Amaierako Lana (GrAL)</h1>
                     <p class="col-md-10 fs-4 mb-4">Zure GrALa egiteko behar duzun guztia, urratsez urrats eta leku batean.</p>
-                    <a class="btn btn-light btn-lg text-primary fw-semibold" href="./egutegia.html">Ikusi GrALaren urratsak <span aria-hidden="true">→</span></a>
+                    <a class="btn btn-light btn-lg text-dark fw-semibold focus-ring" href="./egutegia.html">Ikusi GrALaren urratsak <span aria-hidden="true">→</span></a>
                 </div>
-            </div>
+            </section>
 
             <section class="mb-5" aria-labelledby="hasiera-gida">
                 <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-3">
                     <div>
-                        <p class="text-primary fw-semibold text-uppercase small mb-1">Hasi hemendik</p>
+                        <p class="text-body-secondary fw-semibold text-uppercase small mb-1">Hasi hemendik</p>
                         <h2 class="h3 fw-bold mb-0" id="hasiera-gida">Zer behar duzu orain?</h2>
                     </div>
                     <p class="text-secondary mb-0">Aukeratu atal bat informazio zehatza aurkitzeko.</p>
                 </div>
-                <div class="row g-3">
-                    <div class="col-sm-6 col-xl-3">
-                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none" href="./egutegia.html">
+                <div class="row g-3 g-lg-4">
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none focus-ring" href="./egutegia.html">
                             <div class="card-body">
                                 <span class="badge text-bg-primary mb-3">1. pausoa</span>
                                 <h3 class="h5 card-title">Noiz egin behar dut?</h3>
                                 <p class="card-text text-secondary">Ikusi prozesuko urratsak eta epe orientagarriak.</p>
-                                <span class="link-primary fw-semibold">Ikusi egutegia →</span>
+                                <span class="link-body-emphasis text-decoration-underline link-offset-2 fw-semibold">Ikusi egutegia →</span>
                             </div>
                         </a>
                     </div>
-                    <div class="col-sm-6 col-xl-3">
-                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none" href="./memoriak.html">
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none focus-ring" href="./memoriak.html">
                             <div class="card-body">
                                 <span class="badge text-bg-success mb-3">Adibideak</span>
                                 <h3 class="h5 card-title">Nola egin memoria?</h3>
                                 <p class="card-text text-secondary">Ikusi aurreko lanak eta memoria egiteko gomendioak.</p>
-                                <span class="link-primary fw-semibold">Ikusi memoriak →</span>
+                                <span class="link-body-emphasis text-decoration-underline link-offset-2 fw-semibold">Ikusi memoriak →</span>
                             </div>
                         </a>
                     </div>
-                    <div class="col-sm-6 col-xl-3">
-                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none" href="./araudiorokorra.html">
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none focus-ring" href="./araudiorokorra.html">
                             <div class="card-body">
                                 <span class="badge text-bg-warning mb-3">Baldintzak</span>
                                 <h3 class="h5 card-title">Zer arau bete behar ditut?</h3>
                                 <p class="card-text text-secondary">Kontsultatu baldintza nagusiak eta dokumentu ofizialak.</p>
-                                <span class="link-primary fw-semibold">Irakurri araudia →</span>
+                                <span class="link-body-emphasis text-decoration-underline link-offset-2 fw-semibold">Irakurri araudia →</span>
                             </div>
                         </a>
                     </div>
-                    <div class="col-sm-6 col-xl-3">
-                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none" href="./galdetegia.html">
+                    <div class="col-12 col-sm-6 col-xl-3">
+                        <a class="card h-100 border rounded-4 shadow-sm text-body text-decoration-none focus-ring" href="./galdetegia.html">
                             <div class="card-body">
                                 <span class="badge text-bg-info mb-3">Ikasi</span>
                                 <h3 class="h5 card-title">Ondo ulertu dut?</h3>
                                 <p class="card-text text-secondary">Probatu zure ezagutzak galdetegi laburrarekin.</p>
-                                <span class="link-primary fw-semibold">Egin galdetegia →</span>
+                                <span class="link-body-emphasis text-decoration-underline link-offset-2 fw-semibold">Egin galdetegia →</span>
                             </div>
                         </a>
                     </div>
                 </div>
             </section>
 
-            <div class="alert alert-info d-flex align-items-start gap-3 mb-5" role="note">
+            <div class="alert alert-info d-flex align-items-start gap-3 mb-5" role="status">
                 <span class="fs-4" aria-hidden="true">ℹ️</span>
                 <div><strong>Ohar garrantzitsua:</strong> webgune hau informazio-gida da. Epe eta arau ofizialen kasuan, egiaztatu beti Fakultateak argitaratutako azken informazioa.</div>
             </div>
@@ -191,7 +169,7 @@
                     </div>
                     <div class="col-md-7">
                         <div class="card-body p-4">
-                            <h2 class="h4 card-title text-primary">Etika eta Garapen Jasangarria</h2>
+                            <h2 class="h4 card-title">Etika eta Garapen Jasangarria</h2>
                             <p class="card-text mb-0">GrAL guztiek giza eskubideei eta 2030 EHUagendaren helburuei buruzko hausnarketa jaso behar dute. Irudiak lanaren eragin sozial eta ingurumenaren analisiaren garrantzia gogorarazten du.</p>
                         </div>
                     </div>
@@ -221,14 +199,14 @@
                             <h2 class="card-title h4 mb-3">Eskaintzen diren Graduak eta Espezialitateak</h2>
                             <p class="card-text">GrALa ikasleak hautatutako graduko ikasketen eta espezialitatearen barruan kokatzen da:</p>
 
-                            <h5 class="h6 mt-3 text-primary">1. Informatika Ingeniaritzako Gradua:</h5>
+                            <h3 class="h6 mt-3 text-body fw-semibold">1. Informatika Ingeniaritzako Gradua:</h3>
                             <ul class="mb-2">
                                 <li>Softwarearen Ingeniaritza</li>
                                 <li>Konputagailuen Ingeniaritza</li>
                                 <li>Konputazioa</li>
                             </ul>
 
-                            <h5 class="h6 mt-3 text-primary">2. Adimen Artifizialeko Gradua</h5>
+                            <h3 class="h6 mt-3 text-body fw-semibold">2. Adimen Artifizialeko Gradua</h3>
                         </div>
                     </div>
                 </div>
@@ -238,15 +216,15 @@
                 <div class="col-lg-6">
                     <div class="card h-100 shadow-sm border-0">
                         <div class="card-body">
-                            <h3 class="h5 mb-3">Garapenerako Funtsezko Ezaugarriak</h3>
-                            <h6 class="text-primary">Modalitateak:</h6>
-                            <ul>
-                                <li><strong>Adostutako lanak:</strong> Ikaslearen eta irakaslearen artean zuzenean definitutakoak.</li>
-                                <li><strong>Eskainitako lanak:</strong> Sailek urtero argitaratzen duten eskaintzatik aukeratutakoak.</li>
-                                <li><strong>Kanpo-erakundeetako lanak:</strong> Enpresetan edo mugikortasun-programetan (Erasmus/Séneca) egindakoak, unibertsitateko tutore batekin.</li>
+                            <h2 class="h4 mb-3">Garapenerako Funtsezko Ezaugarriak</h2>
+                            <h3 class="h6 text-body fw-semibold">Modalitateak:</h3>
+                            <ul class="list-group list-group-flush gap-2">
+                                <li class="list-group-item bg-transparent px-0"><strong>Adostutako lanak:</strong> Ikaslearen eta irakaslearen artean zuzenean definitutakoak.</li>
+                                <li class="list-group-item bg-transparent px-0"><strong>Eskainitako lanak:</strong> Sailek urtero argitaratzen duten eskaintzatik aukeratutakoak.</li>
+                                <li class="list-group-item bg-transparent px-0"><strong>Kanpo-erakundeetako lanak:</strong> Enpresetan edo mugikortasun-programetan (Erasmus/Séneca) egindakoak, unibertsitateko tutore batekin.</li>
                             </ul>
 
-                            <h6 class="text-primary mt-3">Hizkuntza:</h6>
+                            <h3 class="h6 text-body fw-semibold mt-3">Hizkuntza:</h3>
                             <p>Memoria eta defentsa publikoa euskaraz, gaztelaniaz edo ingelesez egin daitezke, baina betiere memoria zein defentsa hizkuntza berean egingo dira.</p>
                         </div>
                     </div>
@@ -255,29 +233,35 @@
                 <div class="col-lg-6">
                     <div class="card h-100 shadow-sm border-0">
                         <div class="card-body">
-                            <h3 class="h5 mb-3">Baldintzak, Etika eta Jabetza</h3>
+                            <h2 class="h4 mb-3">Baldintzak, Etika eta Jabetza</h2>
 
-                            <h6 class="text-primary">Defentsarako gutxieneko baldintza:</h6>
+                            <h3 class="h6 text-body fw-semibold">Defentsarako gutxieneko baldintza:</h3>
                             <p>Lana defendatu eta ebaluatu ahal izateko, ikasleari gehienez hautazko 3 irakasgai (18 kreditu hautazko) falta ahal zaizkio. Matrikula egiterakoan, ikasketa plana amaitzeko geratzen diren irakasgai guztietan matrikulatuta egon behar da.</p>
 
-                            <h6 class="text-primary mt-3">Balioak eta etika:</h6>
+                            <h3 class="h6 text-body fw-semibold mt-3">Balioak eta etika:</h3>
                             <p>Lan guztiek giza eskubideen, berdintasunaren eta Garapen Jasangarriaren Helburuen (GJH / 2030 EHUagenda) inguruko gutxieneko 200 hitzeko gogoeta jaso behar dute. Implikazio etikoak dituzten lanek UPV/EHUko Etika Batzordearen edo Zerbitzuaren baimenak beharko dituzte.</p>
 
-                            <h6 class="text-primary mt-3">Jabetza intelektuala:</h6>
+                            <h3 class="h6 text-body fw-semibold mt-3">Jabetza intelektuala:</h3>
                             <p>Eskubideak ikasleari dagozkio. Lana digitalizatu eta ADDI gordailu akademikoaren bidez argitaratu daiteke.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
+    </main>
 
-        <footer class="bg-body-tertiary text-body py-4 mt-5 border-top">
-            <div class="container text-center">
-                <p class="mb-1 fw-bold">Informatika Fakultatea</p>
-                <p class="mb-0 text-secondary">Manuel Lardizabal pasealekua, 1, 20018 Donostia / San Sebastián, Gipuzkoa</p>
+    <footer class="bg-body-tertiary text-body border-top py-4 mt-5">
+        <div class="container">
+            <div class="row g-3 align-items-start">
+                <div class="col-12 col-md-4">
+                    <p class="mb-0 fw-bold">Informatika Fakultatea</p>
+                </div>
+                <div class="col-12 col-md-8">
+                    <address class="mb-0 text-secondary">Manuel Lardizabal pasealekua, 1, 20018 Donostia / San Sebastián, Gipuzkoa</address>
+                </div>
             </div>
-        </footer>
-    </div>
+        </div>
+    </footer>
 
     <script src="./js/script.js"></script>
 </body>
